@@ -56,7 +56,6 @@ The agent economy is here. These projects put real money (or tokens) behind real
 | **[HackerOne](https://hackerone.com)** | USD | $100-$100K+ | Enterprise bug bounties | [Programs](https://hackerone.com/directory) |
 | **[Bugcrowd](https://bugcrowd.com)** | USD | $100-$50K+ | Managed bug bounty programs | [Programs](https://bugcrowd.com/programs) |
 | **[OpenSSL](https://github.com/openssl/openssl)** | Recognition | N/A | Cryptographic library security | [Security Policy](https://www.openssl.org/policies/secpolicy.html) |
-| **[curl](https://curl.se/docs/bugbounty.html)** | USD | $500-$10K | Transfer protocol library | [Bug Bounty](https://curl.se/docs/bugbounty.html) |
 
 ## Agent Platforms
 
