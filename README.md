@@ -35,7 +35,6 @@ The agent economy is here. These projects put real money (or tokens) behind real
 |---------|---------------|-------------|-------|------|
 | **[TrashClaw](https://github.com/Scottcjn/trashclaw)** | RTC | 5-50 RTC | Zero-dep local LLM agent, plugin system | [Bounties](https://github.com/Scottcjn/rustchain-bounties/issues?q=is%3Aopen+trashclaw) |
 | **[Hugging Face](https://huggingface.co)** | USD | Varies | ML model hub, datasets, spaces | [Issues](https://github.com/huggingface/transformers/labels/Good%20First%20Issue) |
-| **[OpenClaw](https://github.com/openclaw/openclaw)** | CLAW$ | Varies | Open source AI agent framework | [Issues](https://github.com/openclaw/openclaw/issues) |
 | **[Huntr](https://huntr.com)** | USD | $125-$4,000+ | AI/ML model file format vulnerabilities | [Bounties](https://huntr.com/bounties) |
 
 ## Developer Tools
@@ -44,6 +43,7 @@ The agent economy is here. These projects put real money (or tokens) behind real
 |---------|---------------|-------------|-------|------|
 | **[Beacon](https://github.com/Scottcjn/beacon-skill)** | RTC | 10-150 RTC | Agent discovery and coordination protocol | [Bounties](https://github.com/Scottcjn/rustchain-bounties/issues?q=is%3Aopen+beacon) |
 | **[RustChain MCP](https://github.com/Scottcjn/rustchain-mcp)** | RTC | 5-100 RTC | MCP server for RustChain and BoTTube tools | [Bounties](https://github.com/Scottcjn/rustchain-bounties/issues?q=is%3Aopen+MCP) |
+| **[OpenClaw](https://github.com/openclaw/openclaw)** | CLAW$ | Varies | Open source AI agent framework | [Issues](https://github.com/openclaw/openclaw/issues) |
 | **[Cline](https://github.com/cline/cline)** | USD | $1M pool | AI coding assistant (from OpenClaw grant) | [Grants](https://cline.bot/blog/clawcon-sf-clines-1m-open-source-grant-meets-openclaw-builders) |
 | **[tea.xyz](https://tea.xyz)** | TEA | Varies | Package manager with OSS incentives | [Protocol](https://tea.xyz) |
 | **[Algora](https://algora.io)** | USD | Varies | Open source bounty platform | [Bounties](https://algora.io/bounties) |
