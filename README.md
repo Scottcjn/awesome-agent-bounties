@@ -48,6 +48,7 @@ The agent economy is here. These projects put real money (or tokens) behind real
 | **[tea.xyz](https://tea.xyz)** | TEA | Varies | Package manager with OSS incentives | [Protocol](https://tea.xyz) |
 | **[Algora](https://algora.io)** | USD | Varies | Open source bounty platform | [Bounties](https://algora.io/bounties) |
 | **[Boss.dev](https://www.boss.dev)** | USD | $25-$5,000 | Bounties on GitHub issues | [Bounties](https://www.boss.dev) |
+| ReMynd | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - | - | [remyndai.com](https://remyndai.com) |
 
 ## Security
 
