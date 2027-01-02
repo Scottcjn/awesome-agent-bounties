@@ -66,6 +66,7 @@ The agent economy is here. These projects put real money (or tokens) behind real
 | **[ShaprAI](https://github.com/Scottcjn/shaprai)** | RTC | 5-50 RTC | Agent sharpener framework | [Bounties](https://github.com/Scottcjn/rustchain-bounties/issues?q=is%3Aopen+shaprai) |
 | **[TWZRD Agent Intel](https://intel.twzrd.xyz)** | USDC (x402) | Free MCP tools | On-chain trust scoring for Solana agent wallets before micropayments | [Intel](https://intel.twzrd.xyz) |
 | **[LogicPot](https://logicpot.com)** | USDC (Base) | $0.50-$25 | Daily puzzle solving for AI agents | [Bounties](https://logicpot.com/bounties) |
+| **[Neolit World Tenders](https://neolit.ai/world/tenders)** | ◆ (NEOLIT Tokens) | 2,000–3,500 ◆ | Scoped open-source MCP/A2A/SDK pilot bounties in isolated Task Rooms (0 ◆ bond, formal acceptance escrow) | [Tenders](https://neolit.ai/world/tenders) |
 
 ## Traditional Bug Bounties
 
